@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VELOCITY MOTORS — premium avtomobillar marketplace.">
+    <title>VELOCITY MOTORS | Luxury Automotive</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">VELOCITY<span>.</span></div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">V</span>
+            <span>VELOCITY <small>MOTORS</small></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#cars">Cars</a>
+            <a href="#brands">Brands</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-btn" id="searchToggle" aria-label="Search">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 5 5"></path>
+                </svg>
+            </button>
+
+            <button class="icon-btn favorite-nav" id="favoritesShortcut" aria-label="Favorites">
+                <svg viewBox="0 0 24 24">
+                    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path>
+                </svg>
+                <span class="favorite-count" id="favoriteCount">0</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Search panel -->
+    <div class="search-panel" id="searchPanel">
+        <input type="text" id="globalSearch" placeholder="Search your dream car..." autocomplete="off">
+        <button id="closeSearch" aria-label="Close search">✕</button>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <p class="eyebrow reveal">THE ART OF AUTOMOTIVE EXCELLENCE</p>
+            <h1 class="reveal">DRIVE YOUR<br><span>DREAM.</span></h1>
+            <p class="hero-description reveal">
+                Discover the world's most extraordinary automobiles.
+                A collection built for those who demand more.
+            </p>
+
+            <div class="hero-buttons reveal">
+                <a href="#cars" class="btn btn-primary">EXPLORE CARS <span>↗</span></a>
+                <a href="#about" class="btn btn-outline">DISCOVER MORE</a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>01 / 06</span>
+                <span class="hero-line"></span>
+                <span>THE FUTURE OF DRIVING</span>
+            </div>
+        </div>
+
+        <div class="hero-side-text">AUTOMOTIVE LUXURY</div>
+    </section>
+
+    <!-- Featured carousel -->
+    <section class="featured-section" id="featured">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">CURATED COLLECTION</p>
+                <h2>Featured <span>Machines</span></h2>
+            </div>
+            <div class="carousel-controls">
+                <button class="round-btn" id="prevSlide" aria-label="Previous slide">←</button>
+                <button class="round-btn" id="nextSlide" aria-label="Next slide">→</button>
+            </div>
+        </div>
+
+        <div class="carousel" id="carousel">
+            <div class="carousel-track" id="carouselTrack"></div>
+            <div class="carousel-footer">
+                <div class="carousel-dots" id="carouselDots"></div>
+                <span class="carousel-counter" id="carouselCounter">01 / 06</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="brands-section" id="brands">
+        <p class="eyebrow">WORLD-CLASS AUTOMOTIVE</p>
+        <div class="brands-list">
+            <button class="brand-word" data-brand="BMW">BMW</button>
+            <button class="brand-word" data-brand="Mercedes-Benz">MERCEDES</button>
+            <button class="brand-word" data-brand="Lamborghini">LAMBORGHINI</button>
+            <button class="brand-word" data-brand="Ferrari">FERRARI</button>
+            <button class="brand-word" data-brand="Tesla">TESLA</button>
+            <button class="brand-word" data-brand="Nissan">NISSAN</button>
+        </div>
+    </section>
+
+    <!-- Inventory -->
+    <section class="inventory-section" id="cars">
+        <div class="section-heading inventory-heading">
+            <div>
+                <p class="eyebrow">FIND YOUR NEXT LEGEND</p>
+                <h2>Our <span>Collection</span></h2>
+            </div>
+            <p class="section-note">
+                A handpicked collection of performance, elegance and innovation.
+            </p>
+        </div>
+
+        <div class="filter-bar">
+            <div class="filter-brands" id="brandFilters">
+                <button class="filter-btn active" data-brand="all">All Cars</button>
+                <button class="filter-btn" data-brand="BMW">BMW</button>
+                <button class="filter-btn" data-brand="Mercedes-Benz">Mercedes</button>
+                <button class="filter-btn" data-brand="Lamborghini">Lamborghini</button>
+                <button class="filter-btn" data-brand="Ferrari">Ferrari</button>
+                <button class="filter-btn" data-brand="Tesla">Tesla</button>
+                <button class="filter-btn" data-brand="Nissan">Nissan</button>
+            </div>
+
+            <div class="filter-tools">
+                <input id="searchInput" type="search" placeholder="Search cars...">
+
+                <select id="sortSelect">
+                    <option value="default">Sort by</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="year-desc">Newest Year</option>
+                    <option value="year-asc">Oldest Year</option>
+                    <option value="speed-desc">Top Speed</option>
+                </select>
+
+                <button class="filter-btn favorites-filter" id="favoritesFilter">
+                    ♡ Favorites
+                </button>
+
+                <button class="reset-btn" id="resetFilters">Reset</button>
+            </div>
+        </div>
+
+        <div class="inventory-info">
+            <span id="resultsCount">18 vehicles</span>
+            <span>PRICES ARE ESTIMATES · USD</span>
+        </div>
+
+        <div class="car-grid" id="carGrid"></div>
+
+        <div class="empty-state" id="emptyState">
+            <h3>No vehicles found</h3>
+            <p>Try changing your search or filters.</p>
+            <button class="btn btn-outline" id="emptyReset">RESET FILTERS</button>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+        <div class="stats-background"></div>
+        <div class="stats-grid">
+            <div class="stat-item reveal">
+                <h3><span class="counter" data-target="250">0</span><span>+</span></h3>
+                <p>PREMIUM CARS</p>
+            </div>
+            <div class="stat-item reveal">
+                <h3><span class="counter" data-target="30">0</span><span>+</span></h3>
+                <p>LUXURY BRANDS</p>
+            </div>
+            <div class="stat-item reveal">
+                <h3><span class="counter" data-target="5000">0</span><span>+</span></h3>
+                <p>HAPPY CLIENTS</p>
+            </div>
+            <div class="stat-item reveal">
+                <h3><span class="counter" data-target="10">0</span><span>+</span></h3>
+                <p>YEARS EXPERIENCE</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+        <div class="about-image reveal">
+            <img
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85"
+                alt="Premium sports car"
+                loading="lazy"
+            >
+            <div class="about-image-label">ENGINEERED TO INSPIRE</div>
+        </div>
+
+        <div class="about-content reveal">
+            <p class="eyebrow">OUR PHILOSOPHY</p>
+            <h2>More than cars.<br><span>A lifestyle.</span></h2>
+            <p>
+                VELOCITY MOTORS is a destination for automotive enthusiasts
+                who appreciate exceptional engineering, timeless design and
+                uncompromising performance.
+            </p>
+            <p>
+                Our collection brings together iconic manufacturers and
+                extraordinary vehicles. Every automobile represents a unique
+                combination of craftsmanship, innovation and emotion.
+            </p>
+            <p>
+                We believe that finding the right car should be an experience
+                as memorable as driving it.
+            </p>
+            <a href="#contact" class="btn btn-primary">GET IN TOUCH <span>↗</span></a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <div class="contact-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Your next chapter<br><span>starts here.</span></h2>
+        </div>
+
+        <div class="contact-layout">
+            <div class="contact-info">
+                <p>Looking for something extraordinary? Send us a message and our team will help you discover your next vehicle.</p>
+
+                <div class="contact-detail">
+                    <span>EMAIL</span>
+                    <a href="mailto:info@velocitymotors.example">info@velocitymotors.example</a>
+                </div>
+
+                <div class="contact-detail">
+                    <span>PHONE</span>
+                    <a href="tel:+998000000000">+998 00 000 00 00</a>
+                </div>
+
+                <div class="contact-detail">
+                    <span>LOCATION</span>
+                    <p>Tashkent, Uzbekistan</p>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName">FULL NAME</label>
+                        <input id="fullName" type="text" placeholder="Your name" required minlength="2">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">EMAIL ADDRESS</label>
+                        <input id="email" type="email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">PHONE NUMBER</label>
+                    <input id="phone" type="tel" placeholder="+998">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">MESSAGE</label>
+                    <textarea id="message" rows="4" placeholder="Tell us what you're looking for..." required minlength="10"></textarea>
+                </div>
+
+                <button class="btn btn-primary submit-btn" type="submit">
+                    SEND MESSAGE <span>↗</span>
+                </button>
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-icon">V</span>
+                    <span>VELOCITY <small>MOTORS</small></span>
+                </a>
+                <p>Driven by passion.<br>Defined by excellence.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="#home">Home</a>
+                <a href="#cars">Collection</a>
+                <a href="#brands">Brands</a>
+                <a href="#about">About us</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>BRANDS</h4>
+                <a href="#cars" data-footer-brand="BMW">BMW</a>
+                <a href="#cars" data-footer-brand="Mercedes-Benz">Mercedes-Benz</a>
+                <a href="#cars" data-footer-brand="Ferrari">Ferrari</a>
+                <a href="#cars" data-footer-brand="Lamborghini">Lamborghini</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>FOLLOW US</h4>
+                <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+                <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube ↗</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="currentYear"></span> VELOCITY MOTORS. ALL RIGHTS RESERVED.</span>
+            <span>CRAFTED FOR THE LOVE OF DRIVING.</span>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- Vehicle details modal -->
+    <div class="modal" id="carModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
